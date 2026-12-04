@@ -6,10 +6,13 @@
     "geography": [
       "Canada"
     ],
-    "summary": "Personal assistance for eligible essential expenses; short-term therapy may qualify.",
-    "eligibility": "Income criteria and intake limits apply; confirm current availability.",
+    "summary": "Up to $5,000 for eligible personal needs, including psychotherapy lasting under six months. Two quotes and financial documentation required; approved vendors paid by AMEX only.",
+    "eligibility": "Citizenship or permanent residency and household income criteria. Regional capacity not confirmed.",
     "url": "https://www.dayforcecares.com/ca/apply",
-    "verifiedAt": null
+    "verifiedAt": "2026-12-04",
+    "deadline": "2026-12-14",
+    "action": "Check Ontario intake before preparing an application.",
+    "priority": true
   },
   {
     "id": "oxford-housing",
@@ -30,10 +33,10 @@
     "geography": [
       "Ontario"
     ],
-    "summary": "Find local social and community services by location and need.",
+    "summary": "Ontario community service navigator. New website launched November 24; call or text 211 if online search is unavailable.",
     "eligibility": "Free information and referral.",
-    "url": "https://211ontario.ca/",
-    "verifiedAt": null
+    "url": "https://on.211.ca/",
+    "verifiedAt": "2026-12-04"
   },
   {
     "id": "stop",
@@ -54,10 +57,13 @@
     "geography": [
       "Ontario"
     ],
-    "summary": "Clinical learning programs for healthcare professionals.",
-    "eligibility": "Confirm intake, professional eligibility and cost.",
+    "summary": "Winter 2027 DBT module: 12 weekly Tuesday sessions, 9:30–11 ET, January–March. Registration advertised as open; not therapist certification.",
+    "eligibility": "Primary and community healthcare providers. Confirm fees and remaining places with organizer.",
     "url": "https://camh.echoontario.ca/programs-pt/",
-    "verifiedAt": null
+    "verifiedAt": "2026-12-04",
+    "action": "Review registration and attendance commitments.",
+    "priority": true,
+    "reviewBy": "2026-12-18"
   },
   {
     "id": "college",
