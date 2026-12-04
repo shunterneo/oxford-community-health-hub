@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dayforce",
+    "title": "Dayforce Cares Canada",
+    "category": "Financial assistance",
+    "geography": [
+      "Canada"
+    ],
+    "summary": "Personal assistance for eligible essential expenses; short-term therapy may qualify.",
+    "eligibility": "Income criteria and intake limits apply; confirm current availability.",
+    "url": "https://www.dayforcecares.com/ca/apply",
+    "verifiedAt": null
+  },
+  {
+    "id": "oxford-housing",
+    "title": "Oxford County housing stability services",
+    "category": "Housing",
+    "geography": [
+      "Oxford County"
+    ],
+    "summary": "Explore local housing stability and emergency financial supports.",
+    "eligibility": "Assessment required; confirm current programs.",
+    "url": "https://www.oxfordcounty.ca/services-for-you/human-services/shelter-and-housing/",
+    "verifiedAt": null
+  },
+  {
+    "id": "211",
+    "title": "211 Ontario",
+    "category": "Community services",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Find local social and community services by location and need.",
+    "eligibility": "Free information and referral.",
+    "url": "https://211ontario.ca/",
+    "verifiedAt": null
+  },
+  {
+    "id": "stop",
+    "title": "CAMH STOP on the Net",
+    "category": "Mental health and addictions",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Smoking cessation support; check current enrolment and medication eligibility.",
+    "eligibility": "Confirm program criteria and availability.",
+    "url": "https://www.camh.ca/en/science-and-research/find-a-study/stop-on-the-net",
+    "verifiedAt": null
+  },
+  {
+    "id": "echo",
+    "title": "Project ECHO Ontario Psychotherapy",
+    "category": "Training",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Clinical learning programs for healthcare professionals.",
+    "eligibility": "Confirm intake, professional eligibility and cost.",
+    "url": "https://camh.echoontario.ca/programs-pt/",
+    "verifiedAt": null
+  },
+  {
+    "id": "college",
+    "title": "Ontario College of Social Workers and Social Service Workers",
+    "category": "Practice updates",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Professional standards, legislation and regulatory announcements.",
+    "eligibility": "Public information.",
+    "url": "https://www.ocswssw.org/",
+    "verifiedAt": null
+  },
+  {
+    "id": "hvmp",
+    "title": "Home and Vehicle Modification Program",
+    "category": "Financial assistance",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Accessibility modifications for eligible people with disabilities.",
+    "eligibility": "Confirm financial and disability criteria.",
+    "url": "https://www.marchofdimes.ca/en-ca/programs/am/hvmp",
+    "verifiedAt": null
+  },
+  {
+    "id": "unison",
+    "title": "Unison Fund therapy support",
+    "category": "Mental health and addictions",
+    "geography": [
+      "Canada"
+    ],
+    "summary": "Therapy support for eligible Canadian music industry workers.",
+    "eligibility": "Occupational eligibility and program approval required.",
+    "url": "https://unisonfund.ca/therapysupport/",
+    "verifiedAt": null
+  },
+  {
+    "id": "victims",
+    "title": "Victim Assistance Services of Oxford County",
+    "category": "Mental health and addictions",
+    "geography": [
+      "Oxford County"
+    ],
+    "summary": "Local victim support and navigation to eligible funded services.",
+    "eligibility": "Contact agency for assessment.",
+    "url": "https://vasoc.on.ca/",
+    "verifiedAt": null
+  },
+  {
+    "id": "swph",
+    "title": "Southwestern Public Health",
+    "category": "Community services",
+    "geography": [
+      "Oxford County"
+    ],
+    "summary": "Regional public health programs and service updates.",
+    "eligibility": "Program-specific criteria.",
+    "url": "https://www.swpublichealth.ca/",
+    "verifiedAt": null
+  },
+  {
+    "id": "easter",
+    "title": "Easter Seals Ontario equipment funding",
+    "category": "Financial assistance",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Equipment assistance for eligible children and youth with physical disabilities.",
+    "eligibility": "Confirm age, registration and equipment criteria.",
+    "url": "https://services.easterseals.org/equipment-funding/",
+    "verifiedAt": null
+  },
+  {
+    "id": "grants",
+    "title": "Ontario government funding opportunities",
+    "category": "Funding",
+    "geography": [
+      "Ontario"
+    ],
+    "summary": "Provincial grant information for eligible organizations.",
+    "eligibility": "Eligibility and deadlines vary by program.",
+    "url": "https://www.ontario.ca/page/available-funding-opportunities-ontario-government",
+    "verifiedAt": null
+  }
+]
